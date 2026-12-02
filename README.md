@@ -1,2 +1,7 @@
-# my-firstProject-_-261401012-
-My first GitHub repository
+# My First Project
+## About
+This is my first GitHub repository created.
+## Student Info
+- Name: Waseem Khan
+- Program: BS Computer Engineering
+- Date: December, 2026
